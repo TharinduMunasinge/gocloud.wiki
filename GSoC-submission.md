@@ -12,7 +12,7 @@ This is the list of contributions to the organization's main repository:
 https://github.com/scorelab/gocloud/commits/master?author=TharinduMunasinge
 https://github.com/scorelab/gocloud/pull/2
 
-By the time I of this submission both my local repository and organization's repository are identical since I am the only one who contributes for the project currently.
+By the time of this submission both my local repository and organization's repository are identical since this is the initial contribution for the project
 
 ## Pending
 Wrap the existing low level provider specific calls and provide abstract API interface to the end user.
